@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Midias</title>
+    </head>
+    <body>
+        <h1>Trabalhando com Midia</h1>
+        <p>Para inserir uma musica MP3 em sua pagina web, o arquivo DEVE estar na pasta raiz do projeto (site)</p>
+        <audio controls>
+            <source src="midia/metalica_nothing.mp3">
+        </audio>
+        <br>
+        <hr>
+        <p>Veja o video a seguir</p>
+        <video controls>
+            <source src="midia/london.mp4" type="video/mp4">
+        </video>
+        <br>
+        <hr>
+        <video controls>
+            <source src="midia/pink-floyd.mp4" type="video/mp4">
+            <track kind="subtitles" srclang="en" src="midia/legenda-en.vtt" label="Português Brasil" default>
+        </video>
+    </body>
+</html>
